@@ -1,0 +1,113 @@
+# Dependências
+node_modules/
+.pnp
+.pnp.js
+
+# Builds
+dist/
+build/
+.next/
+out/
+.turbo/
+coverage/
+*.tsbuildinfo
+
+# Ambiente
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Playwright
+e2e/.auth/
+test-results/
+playwright-report/
+blob-report/
+.playwright/
+/output/image-refresh/
+/output/
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Prisma
+apps/api/prisma/*.db
+
+# Arquivos internos do projeto (não publicar)
+# Documentação pública: publicar somente os arquivos revisados abaixo.
+**/docs/
+!/docs/
+/docs/*
+!/docs/README.md
+!/docs/PRODUTO.md
+!/docs/ARQUITETURA.md
+!/docs/DESENVOLVIMENTO.md
+!/docs/OPERACAO.md
+!/docs/PAGAMENTOS.md
+!/docs/SEGURANCA.md
+!/docs/TESTES.md
+!/docs/HISTORICO.md
+!/docs/REFERENCIA_API.md
+!/docs/MODELO_DADOS.md
+!/docs/documentacao/
+/docs/documentacao/*
+!/docs/documentacao/Nexly_Documentacao_Completa_ABNT.docx
+!/docs/documentacao/Nexly_Documentação.docx
+!/docs/documentacao/Nexly_Plano_de_Testes_e_GOT_ABNT.docx
+!/docs/documentacao/CHECKLIST_FINALIZACAO.md
+!/docs/documentacao/REVISAO_APRESENTACAO_2026-10-29.md
+!/docs/documentacao/historico/
+/docs/documentacao/historico/*
+!/docs/documentacao/historico/*.docx
+!/docs/Screenshots/
+/docs/Screenshots/*
+!/docs/Screenshots/*.png
+.clinerules
+docs-deploy.md
+comunictionIA.md
+configuracao.md
+planejamento.md
+*.pem
+
+# Instaladores baixados (não versionar)
+pg-installer.exe
+install-pg.bat
+*.msi
+*.exe.bak
+
+# JWT keys (geradas localmente)
+jwt-*.pem
+jwt-*.key
+
+
+services/nexusauth/.env
+services/nexusauth/keys/
+services/nexusauth/node_modules/
+services/nexusauth/dist/
+
+# Logos de exemplo (assets locais não versionados)
+img/
+
+# Backups do banco (dumps cifrados — nunca versionar)
+backups/
+*.dump
+*.dump.gpg
+# Relatorios e planejamento internos (somente local)
+/MODULOS_OPERACIONAIS.md
+/MELHORIAS_USUARIO.md
+/[0-9][0-9]_[0-9][0-9].md
+/html.html
+/html-v2.html
+/scripts/RECOVERY.md
+/scripts/TESTE_LOCAL.md
+/services/nexusauth/README exemple.md
